@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-fit-trainer": {
+      "command": "/Users/clementsenat/dev/MCP-FIT-trainer/.venv/bin/python",
+      "args": ["-m", "mcp_fit_trainer.server"],
+      "env": {
+        "FIT_DATA_DIR": "/Users/clementsenat/Library/Mobile Documents/iCloud~com~altifondo~HealthFit/Documents"
+      }
+    }
+  }
+}

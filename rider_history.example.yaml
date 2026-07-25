@@ -1,0 +1,23 @@
+# Example rider_history.yaml — one-time bulk import of historical FTP/weight/
+# HR max, read once at first startup if the rider_metrics_history table is
+# empty. Copy to the path pointed to by RIDER_HISTORY_YAML_PATH (default:
+# ~/.config/mcp-fit-trainer/rider_history.yaml).
+#
+# After the initial import, use the set_ftp/set_weight/set_hr_max MCP tools
+# for ongoing updates — this file is not re-read once the table has data.
+
+ftp:
+  - date: "2023-01-01"
+    value: 220
+    source: "estimated"
+  - date: "2023-09-01"
+    value: 245
+    source: "ramp_test"
+
+poids:
+  - date: "2023-01-01"
+    value: 72.0
+
+fc_max:
+  - date: "2023-01-01"
+    value: 188

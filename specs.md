@@ -26,8 +26,8 @@ génération de plans, conseils.
 
 ## A. Ingestion & gestion des données
 
-- Scanner récursivement un dossier configurable (`.fit` prioritaire,
-  `.tcx`/`.gpx` en fallback), via l'abstraction fournisseur de fichiers.
+- Scanner récursivement un dossier configurable via l'abstraction
+  fournisseur de fichiers.
 - Parser les `.fit` : métadonnées de séance + streams complets (puissance, FC,
   cadence, vitesse, altitude, position, température, timestamp).
 - Gérer proprement les capteurs manquants (une sortie sans capteur de puissance
@@ -35,7 +35,6 @@ génération de plans, conseils.
 - Cache/index SQLite : parser un `.fit` est coûteux, on ne le refait pas à
   chaque requête. Point clé du confort d'usage.
 - Détection d'incrément : ne re-parser que les nouveaux fichiers au démarrage.
-- Déduplication (même sortie parfois en `.fit` et `.tcx`).
 - Normalisation des unités (SI en interne, conversion à l'affichage).
 - Robustesse : un fichier corrompu ne doit pas tuer le serveur.
 - **Détection indoor** : basée sur le champ FIT `sport`/`sub_sport` (ex.
